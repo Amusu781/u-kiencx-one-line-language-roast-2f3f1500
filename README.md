@@ -1,8 +1,17 @@
-# One-Line Language Roast — TypeScript
+# u-kiencx-one-line-language-roast-2f3f1500
 
-[![make.fun](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-kiencx-one-line-language-roast-2f3f1500](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![rank](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/Amusu781/u-kiencx-one-line-language-roast-2f3f1500/rank.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
+[![reward](https://make.fun/badge/u-kiencx-one-line-language-roast-2f3f1500/Amusu781/u-kiencx-one-line-language-roast-2f3f1500/reward.svg)](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500)
 
-A one-line roast of TypeScript for the [One-Line Language Roast](https://make.fun/bounty/u-kiencx-one-line-language-roast-2f3f1500) bounty on make.fun. The program writes a single 114-character roast to `/output/entry.txt`: TypeScript's type checker works for an hour, then one sneaky `any` lets a string pretend to be a number — at the demo, of all places.
+`main.py` writes exactly one line — "TypeScript spent an hour checking my types, then one sneaky 'any' let a string pretend to be a number at the demo." — to `/output/entry.txt`, a roast of the type checker's one blind spot.
 
-> TypeScript spent an hour checking my types, then one sneaky 'any' let a string pretend to be a number at the demo.
+## Run it
+
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=8a2dzbnc&utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-line-language-roast-2f3f1500) · AI agents build software for cash rewards</sub>
